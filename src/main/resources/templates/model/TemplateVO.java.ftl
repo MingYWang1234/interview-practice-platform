@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * ${dataName}视图
  *
- * @author 王铭宇
+ * @author MingYWang1234
  */
 @Data
 public class ${upperDataKey}VO implements Serializable {

@@ -8,7 +8,7 @@ import java.util.Date;
 import java.util.List;
 
 /**
-* @author 王铭宇
+* @author MingYWang1234
 * @description 针对表【question(题目)】的数据库操作Mapper
 * @createDate 2026-10-24 17:12:18
 * @Entity com.wmy.mianshipingtai.model.entity.Question

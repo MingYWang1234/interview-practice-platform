@@ -12,7 +12,7 @@ import javax.servlet.http.HttpServletRequest;
 /**
  * ${dataName}服务
  *
- * @author 王铭宇
+ * @author MingYWang1234
  */
 public interface ${upperDataKey}Service extends IService<${upperDataKey}> {
 

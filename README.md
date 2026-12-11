@@ -2,7 +2,7 @@
 
 基于 Spring Boot 的在线面试刷题平台后端服务，提供用户登录鉴权、题目与题库管理、题目检索、热点缓存和访问风控等能力。
 
-作者：王铭宇
+作者：[MingYWang1234](https://github.com/MingYWang1234)
 
 ## 技术栈
 

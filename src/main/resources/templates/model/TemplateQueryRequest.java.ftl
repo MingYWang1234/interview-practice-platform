@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 查询${dataName}请求
  *
- * @author 王铭宇
+ * @author MingYWang1234
  */
 @EqualsAndHashCode(callSuper = true)
 @Data
